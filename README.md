@@ -1,0 +1,2 @@
+# SentinAI
+DevPost_Hackthon
